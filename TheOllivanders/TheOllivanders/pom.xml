@@ -12,20 +12,20 @@
         <exec.mainClass>main.Main</exec.mainClass>
     </properties>
     <dependencies>
-    <dependency>
-        <groupId>org.xerial</groupId>
-        <artifactId>sqlite-jdbc</artifactId>
-        <version>3.36.0.3</version>
-    </dependency>
-</dependencies>
-<build> 
-<plugins>
+        <dependency>
+            <groupId>org.xerial</groupId>
+            <artifactId>sqlite-jdbc</artifactId>
+            <version>3.36.0.3</version>
+        </dependency>
+    </dependencies>
+    <build> 
+        <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
                 <version>3.6.0</version>
                 <executions>
-                        <execution>
+                    <execution>
                         <phase>package</phase>
                         <goals>
                             <goal>shade</goal>

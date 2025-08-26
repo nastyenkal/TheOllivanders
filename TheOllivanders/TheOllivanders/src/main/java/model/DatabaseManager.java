@@ -27,8 +27,8 @@ public class DatabaseManager {
             
             "CREATE TABLE IF NOT EXISTS wands (" +
             "id INTEGER PRIMARY KEY AUTOINCREMENT," +
-            "Сердцевина_id INTEGER NOT NULL REFERENCES materials(id)," +
-            "Древесина_id INTEGER NOT NULL REFERENCES materials(id)," +
+            "core_id INTEGER NOT NULL REFERENCES materials(id)," +
+            "wood_id INTEGER NOT NULL REFERENCES materials(id)," +
             "status TEXT NOT NULL DEFAULT 'available' CHECK(status IN ('available', 'sold')))",
             
             "CREATE TABLE IF NOT EXISTS customers (" +
